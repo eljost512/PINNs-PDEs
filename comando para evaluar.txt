@@ -1,0 +1,8 @@
+python compact_code/eval_unified.py --model best_model_cartesiano_c_1.00.pth --modo cartesiano --c 1.00 --show
+
+python compact_code/eval_unified.py --model modelo_cartesiano_c_0.10.pth --modo cartesiano --c 0.10 --show
+
+python compact_code/eval_unified.py --model modelo_polar_c_1.10.pth --modo polar --c 1.10 --show
+
+python compact_code/eval_unified.py --model modelo_real_c_0.00.pth --modo real --c 0.00 --show
+
