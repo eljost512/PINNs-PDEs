@@ -1,0 +1,15 @@
+# Parámetros para el entrenamiento de solitones PINN
+c = 1.0
+mode = polar
+max_epochs = 50000
+log_every = 1000
+patience = 100000
+lr_adam = 0.001
+# Pesos en orden: 
+weights = 1.0 1.0 1.0 1.0 1.0 1.0
+# load_from = best_model_cartesiano_c_epoch_random_0.50.pth   # (opcional, descomenta si quieres cargar una semilla)
+hidden_layers = 4
+hidden_units = 50
+xmin = -10.0
+xmax = 10.0
+N_POINTS = 1200
