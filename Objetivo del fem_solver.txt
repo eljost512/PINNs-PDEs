@@ -1,0 +1,5 @@
+Este archivo se usa para comparar con el método tradicional de resolución de la 3IDD, el FEM. Se trata de un método numérico casi 100 veces más rápido y mucho más preciso para el caso unidimensional pero muy difícilmente extrapolable a más dimensiones (ya que obtener una buena malla geométricamente es muy complejo). Además, las PINNs suponen una ventaja cuando no se conoce la solución justamente por la incorporación de métricas de residuos y pérdidas por lo que se corta la dependencia de la malla y de la solución analítica.
+
+Comando para inicializar el programa:
+
+uv run --with scikit-fem,scipy,matplotlib python fem_solver.py
